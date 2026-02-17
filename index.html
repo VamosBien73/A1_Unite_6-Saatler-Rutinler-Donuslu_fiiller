@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <head>
+        <link rel="icon" type="image/png" sizes="32x32" href="/Logolar/VaBien_Akademi_logo_yatay.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/Logolar/VaBien_Akademi_logo_yatay.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/Logolar/VaBien_Akademi_logo_yatay.png">
+    </head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>La Hora, Verbos Irregulares, Rutina | VaBien Akademi
+    VaBien_Akademi_logo-01
+</title>
+
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#0f0c29,#1a1a3e,#24243e);color:#e0e0e0;min-height:100vh;padding:10px}
+.container{max-width:720px;margin:0 auto;padding:10px}
+.header{text-align:center;padding:28px 15px;background:linear-gradient(135deg,#06b6d4,#8b5cf6);border-radius:20px;margin-bottom:20px;box-shadow:0 8px 32px rgba(6,182,212,0.3)}
+.header .brand{font-size:13px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.85);margin-bottom:8px}
+.header h1{font-size:20px;font-weight:800;color:#fff;line-height:1.3}
+.header .subtitle{font-size:11px;color:rgba(255,255,255,0.7);margin-top:8px;line-height:1.5}
+.info-bar{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:12px 18px;margin-bottom:16px;flex-wrap:wrap;gap:8px}
+.timer{font-size:18px;font-weight:700;color:#06b6d4}
+.timer.warning{color:#f39c12}
+.timer.danger{color:#e74c3c;animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
+.progress-text{font-size:14px;font-weight:600;color:rgba(255,255,255,0.7)}
+.progress-bar-container{width:100%;height:6px;background:rgba(255,255,255,0.1);border-radius:3px;overflow:hidden;margin-bottom:16px}
+.progress-bar{height:100%;background:linear-gradient(90deg,#06b6d4,#8b5cf6);border-radius:3px;transition:width 0.4s ease;width:0%}
+.section-label{display:inline-block;padding:5px 14px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
+.sec-hora{background:rgba(251,191,36,0.15);color:#fbbf24;border:1px solid rgba(251,191,36,0.3)}
+.sec-irreg{background:rgba(239,68,68,0.15);color:#f87171;border:1px solid rgba(239,68,68,0.3)}
+.sec-secuencia{background:rgba(34,197,94,0.15);color:#22c55e;border:1px solid rgba(34,197,94,0.3)}
+.sec-pronom{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.3)}
+.sec-dias{background:rgba(14,165,233,0.15);color:#0ea5e9;border:1px solid rgba(14,165,233,0.3)}
+.sec-situar{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.3)}
+.sec-frec{background:rgba(236,72,153,0.15);color:#ec4899;border:1px solid rgba(236,72,153,0.3)}
+.sec-activ{background:rgba(20,184,166,0.15);color:#14b8a6;border:1px solid rgba(20,184,166,0.3)}
+.sec-yorum{background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3)}
+.sec-gloria{background:rgba(244,114,182,0.15);color:#f472b6;border:1px solid rgba(244,114,182,0.3)}
+.sec-okuma{background:rgba(239,68,68,0.15);color:#f87171;border:1px solid rgba(239,68,68,0.3)}
+.question-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:22px 18px;margin-bottom:16px;transition:all 0.3s ease}
+.question-card.correct-card{border-color:rgba(34,197,94,0.4);background:rgba(34,197,94,0.05)}
+.question-card.wrong-card{border-color:rgba(239,68,68,0.4);background:rgba(239,68,68,0.05)}
+.question-number{font-size:12px;font-weight:700;color:rgba(255,255,255,0.4);margin-bottom:8px}
+.question-text{font-size:16px;font-weight:600;color:#fff;margin-bottom:16px;line-height:1.5}
+.reading-box{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:18px;margin-bottom:20px;font-size:14px;line-height:1.9;color:rgba(255,255,255,0.85)}
+.reading-box .rtitle{font-size:18px;font-weight:800;margin-bottom:12px}
+.reading-box .char-name{font-weight:800;display:inline-block;padding:2px 10px;border-radius:6px;margin:8px 0 4px;font-size:13px}
+.reading-box .mafalda{background:rgba(168,85,247,0.2);color:#c084fc}
+.reading-box .manolito{background:rgba(34,197,94,0.2);color:#86efac}
+.reading-box .susanita{background:rgba(236,72,153,0.2);color:#f9a8d4}
+.reading-box .felipe{background:rgba(96,165,250,0.2);color:#93c5fd}
+.options-grid{display:flex;flex-direction:column;gap:10px}
+.option-btn{display:flex;align-items:center;width:100%;padding:14px 16px;background:rgba(255,255,255,0.06);border:2px solid rgba(255,255,255,0.1);border-radius:14px;color:#e0e0e0;font-family:'Poppins',sans-serif;font-size:15px;font-weight:500;cursor:pointer;transition:all 0.25s ease;text-align:left;-webkit-tap-highlight-color:transparent}
+.option-btn:hover:not(.disabled){background:rgba(6,182,212,0.15);border-color:rgba(6,182,212,0.4);transform:translateY(-1px)}
+.option-btn:active:not(.disabled){transform:scale(0.98)}
+.option-btn .letter{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,0.1);font-weight:700;font-size:13px;margin-right:12px;flex-shrink:0}
+.option-btn.correct{background:rgba(34,197,94,0.15);border-color:#22c55e;color:#22c55e}
+.option-btn.correct .letter{background:#22c55e;color:#fff}
+.option-btn.wrong{background:rgba(239,68,68,0.15);border-color:#ef4444;color:#ef4444}
+.option-btn.wrong .letter{background:#ef4444;color:#fff}
+.option-btn.disabled{cursor:default;opacity:0.6}
+.option-btn.correct.disabled,.option-btn.wrong.disabled{opacity:1}
+.explanation{margin-top:14px;padding:14px 16px;border-radius:12px;font-size:14px;line-height:1.6;display:none}
+.explanation.show{display:block}
+.explanation.correct-exp{background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.2);color:#86efac}
+.explanation.wrong-exp{background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);color:#fca5a5}
+.submit-section{text-align:center;margin:30px 0}
+.submit-btn{padding:16px 50px;font-family:'Poppins',sans-serif;font-size:17px;font-weight:700;color:#fff;background:linear-gradient(135deg,#06b6d4,#8b5cf6);border:none;border-radius:16px;cursor:pointer;transition:all 0.3s ease;box-shadow:0 6px 24px rgba(6,182,212,0.4)}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(6,182,212,0.5)}
+.submit-btn:active{transform:scale(0.97)}
+.submit-btn:disabled{opacity:0.5;cursor:not-allowed;transform:none}
+.results-panel{display:none;background:linear-gradient(135deg,rgba(6,182,212,0.1),rgba(139,92,246,0.1));border:1px solid rgba(6,182,212,0.2);border-radius:22px;padding:30px 22px;margin:20px 0;text-align:center}
+.results-panel.show{display:block}
+.results-title{font-size:24px;font-weight:800;color:#fff;margin-bottom:20px}
+.score-circle{width:140px;height:140px;border-radius:50%;margin:0 auto 24px;display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:800;color:#fff;position:relative}
+.score-circle::before{content:'';position:absolute;inset:0;border-radius:50%;padding:4px;background:conic-gradient(var(--score-color) var(--score-deg),rgba(255,255,255,0.1) 0);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
+.stat-box{background:rgba(255,255,255,0.05);border-radius:14px;padding:16px}
+.stat-box .stat-num{font-size:28px;font-weight:800}
+.stat-box .stat-label{font-size:12px;color:rgba(255,255,255,0.5);margin-top:4px}
+.correct-stat{color:#22c55e}
+.wrong-stat{color:#ef4444}
+.section-scores{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.section-score-item{background:rgba(255,255,255,0.05);border-radius:12px;padding:12px;text-align:center}
+.section-score-item .ss-title{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;color:rgba(255,255,255,0.6)}
+.section-score-item .ss-value{font-size:20px;font-weight:800;color:#fff}
+.section-score-item .ss-detail{font-size:11px;color:rgba(255,255,255,0.4);margin-top:2px}
+.restart-btn{margin-top:20px;padding:14px 40px;font-family:'Poppins',sans-serif;font-size:15px;font-weight:700;color:#fff;background:rgba(255,255,255,0.1);border:2px solid rgba(255,255,255,0.2);border-radius:14px;cursor:pointer;transition:all 0.3s ease}
+.restart-btn:hover{background:rgba(255,255,255,0.15)}
+.footer{text-align:center;padding:20px;font-size:12px;color:rgba(255,255,255,0.3)}
+.footer span{color:#06b6d4;font-weight:600}
+.divider{text-align:center;padding:18px 0;margin:10px 0}
+.divider-text{display:inline-block;padding:8px 24px;border-radius:30px;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.divider-mafalda{background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.2);color:#a855f7}
+@media(max-width:480px){.header h1{font-size:17px}.question-text{font-size:15px}.option-btn{font-size:14px;padding:12px 14px}.results-title{font-size:20px}.score-circle{width:120px;height:120px;font-size:30px}}
+</style>
+</head>
+<body>
+    <body> <center> 
+        <img src="Logolar/VaBien_Akademi_logo-01.jpg" alt=""
+        width="300" height="250"/>
+    </body>
+<div class="container">
+<div class="header">
+<div class="brand">VaBien Akademi</div>
+<h1>Saatler-Rutinler-Dönüşlü Fiiller·
+     Rutina Diaria</h1>
+<div class="subtitle">Saat · Düzensiz Fiiller (O>UE, E>IE, E>I) · Dönüşlü Fiiller · Günlük Rutin<br>Haftanın Günleri · Sıklık İfadeleri · Mafalda Okuduğunu Anlama</div>
+</div>
+<div class="info-bar">
+<div class="timer" id="timer">⏱ 60:00</div>
+<div class="progress-text" id="progressText">0 / 60</div>
+</div>
+<div class="progress-bar-container"><div class="progress-bar" id="progressBar"></div></div>
+<div id="questionsContainer"></div>
+<div class="submit-section"><button class="submit-btn" id="submitBtn" onclick="submitTest()">Testi Bitir ✓</button></div>
+<div class="results-panel" id="resultsPanel">
+<div class="results-title">📊 Test Sonuçları</div>
+<div class="score-circle" id="scoreCircle">0%</div>
+<div class="stats-grid">
+<div class="stat-box"><div class="stat-num correct-stat" id="correctCount">0</div><div class="stat-label">Doğru</div></div>
+<div class="stat-box"><div class="stat-num wrong-stat" id="wrongCount">0</div><div class="stat-label">Yanlış</div></div>
+</div>
+<div class="section-scores" id="sectionScores"></div>
+<button class="restart-btn" onclick="location.reload()">🔄 Tekrar Dene</button>
+</div>
+<div class="footer">© 2026 <span>VaBien Akademi</span> · Tüm hakları saklıdır.</div>
+</div>
+<script>
+var TOTAL=60;
+var READING_START=50;
+var questions=[{"section": "La Hora", "sectionClass": "sec-hora", "q": "'Las cuatro y cuarto' saat kaçtır?", "options": ["4:30", "4:15", "4:45", "4:40"], "correct": 1, "explanation": "'Y cuarto' = ve çeyrek (+15 dk). Las cuatro y cuarto = 4:15."}, {"section": "La Hora", "sectionClass": "sec-hora", "q": "'Las ocho menos veinte' saat kaçtır?", "options": ["8:20", "7:20", "7:40", "8:40"], "correct": 2, "explanation": "'Menos veinte' = eksi yirmi (-20 dk). Las ocho menos veinte = 8'e 20 var = 7:40."}, {"section": "La Hora", "sectionClass": "sec-hora", "q": "'Las seis y media' ne anlama gelir?", "options": ["6:15", "6:45", "6:20", "6:30"], "correct": 3, "explanation": "'Y media' = buçuk. Las seis y media = 6:30."}, {"section": "La Hora", "sectionClass": "sec-hora", "q": "'Las diez menos cuarto' saat kaçtır?", "options": ["9:45", "10:15", "10:45", "9:15"], "correct": 0, "explanation": "'Menos cuarto' = eksi çeyrek (-15 dk). Las diez menos cuarto = 10'a çeyrek var = 9:45."}, {"section": "La Hora", "sectionClass": "sec-hora", "q": "'La una en punto' ne anlama gelir?", "options": ["12:00", "1:30", "2:00", "1:00"], "correct": 3, "explanation": "'En punto' = tam. La una en punto = 1:00 (tam bir). Saat 1 için 'La una' (tekil) kullanılır."}, {"section": "La Hora", "sectionClass": "sec-hora", "q": "'¿A qué hora llega el avión?' sorusu ne sorar?", "options": ["Uçak nereye gidiyor?", "Uçak saat kaçta varıyor?", "Uçak ne kadar sürüyor?", "Uçak nerede?"], "correct": 1, "explanation": "'¿A qué hora...?' = Saat kaçta...? Bir olayın saatini sorar. '¿Qué hora es?' ise şu anki saati sorar."}, {"section": "La Hora", "sectionClass": "sec-hora", "q": "12:30 İspanyolcada nasıl söylenir?", "options": ["Son las doce y media", "Es la doce y media", "Son las doce y cuarto", "Son las doce menos media"], "correct": 0, "explanation": "12:30 = Son las doce y media. Saat 1 hariç tüm saatler 'Son las...' ile başlar."}, {"section": "Verbos Irregulares", "sectionClass": "sec-irreg", "q": "VOLVER fiilinde O>UE değişimi hangi şahıslarda OLMAZ?", "options": ["yo, tú", "él, ellos", "nosotros, vosotros", "yo, él"], "correct": 2, "explanation": "O>UE değişimi nosotros ve vosotros'ta olmaz: volvemos, volvéis. Diğer şahıslarda o→ue: vuelvo, vuelves, vuelve, vuelven."}, {"section": "Verbos Irregulares", "sectionClass": "sec-irreg", "q": "'Yo ___ a casa a las seis.' (volver) boşluğa ne gelir?", "options": ["volvo", "vuelvo", "volvemos", "vuelves"], "correct": 1, "explanation": "VOLVER yo çekimi: vuelvo (O>UE). 'Saat altıda eve dönerim.'"}, {"section": "Verbos Irregulares", "sectionClass": "sec-irreg", "q": "EMPEZAR fiilinin 'tú' çekimi hangisidir?", "options": ["empezas", "empiezo", "empiezas", "empieza"], "correct": 2, "explanation": "EMPEZAR E>IE değişimi: tú empiezas. Kök 'e' harfi 'ie' olur."}, {"section": "Verbos Irregulares", "sectionClass": "sec-irreg", "q": "VESTIRSE fiilinde E>I değişimi hangi şahıslarda olur?", "options": ["Sadece yo", "Tüm şahıslarda", "yo, tú, él/ella, ellos", "Sadece nosotros, vosotros"], "correct": 2, "explanation": "E>I değişimi yo, tú, él/ella/usted ve ellos/ellas/ustedes'te olur. Nosotros/vosotros düzenlidir: nos vestimos, os vestís."}, {"section": "Verbos Irregulares", "sectionClass": "sec-irreg", "q": "'Ellos ___ muy temprano.' (empezar) boşluğa ne gelir?", "options": ["empiezan", "empezamos", "empezáis", "empiezo"], "correct": 0, "explanation": "EMPEZAR ellos çekimi: empiezan (E>IE). 'Onlar çok erken başlarlar.'"}, {"section": "Verbos Irregulares", "sectionClass": "sec-irreg", "q": "SALIR fiilinin 'yo' çekimi neden düzensizdir?", "options": ["O harfi UE olur", "E harfi IE olur", "Sonda -go eki alır", "E harfi I olur"], "correct": 2, "explanation": "SALIR: yo salgo. Bazı fiiller yo çekiminde -go eki alır: salir→salgo, hacer→hago, poner→pongo."}, {"section": "Verbos Irregulares", "sectionClass": "sec-irreg", "q": "'Nosotros ___ a las ocho.' (volver) boşluğa ne gelir?", "options": ["vuelvemos", "volvemos", "vuelven", "volvéis"], "correct": 1, "explanation": "VOLVER nosotros çekimi: volvemos. Nosotros'ta O>UE değişimi OLMAZ."}, {"section": "Verbos Irregulares", "sectionClass": "sec-irreg", "q": "Hangisi E>IE düzensizliğine sahip bir fiil DEĞİLDİR?", "options": ["empezar", "preferir", "dormir", "querer"], "correct": 2, "explanation": "'Dormir' O>UE düzensizliğine sahiptir (duermo), E>IE değil. Empezar, preferir ve querer E>IE grubundadır."}, {"section": "Secuenciar Acciones", "sectionClass": "sec-secuencia", "q": "'Primero desayuno y después me ducho.' cümlesindeki sıralama nasıldır?", "options": ["Önce duş, sonra kahvaltı", "Önce kahvaltı, sonra duş", "Aynı anda yapıyor", "Sadece kahvaltı yapıyor"], "correct": 1, "explanation": "'Primero' = önce, 'después' = sonra. Önce kahvaltı eder, sonra duş alır."}, {"section": "Secuenciar Acciones", "sectionClass": "sec-secuencia", "q": "'Me ducho siempre ___ desayunar.' boşluğa ne gelir?", "options": ["después", "luego", "antes de", "después de"], "correct": 2, "explanation": "'Antes de + infinitivo' = -den önce. 'Kahvaltı yapmadan önce her zaman duş alırım.'"}, {"section": "Secuenciar Acciones", "sectionClass": "sec-secuencia", "q": "'Me lavo los dientes ___ comer.' boşluğa ne gelir?", "options": ["primero", "antes de", "luego", "después de"], "correct": 3, "explanation": "'Después de + infinitivo' = -den sonra. 'Yemek yedikten sonra dişlerimi fırçalarım.'"}, {"section": "Secuenciar Acciones", "sectionClass": "sec-secuencia", "q": "Hangisi sıralama ifadesi DEĞİLDİR?", "options": ["primero", "después", "a menudo", "luego"], "correct": 2, "explanation": "'A menudo' = sık sık, bir sıklık (frecuencia) ifadesidir. Primero, después, luego sıralama ifadeleridir."}, {"section": "Verbos Pronominales", "sectionClass": "sec-pronom", "q": "LEVANTARSE fiilinin 'yo' çekimi hangisidir?", "options": ["me levanto", "te levanto", "se levanto", "levanto me"], "correct": 0, "explanation": "Dönüşlü fiillerde zamir fiilden önce gelir: yo → me levanto. me/te/se/nos/os/se."}, {"section": "Verbos Pronominales", "sectionClass": "sec-pronom", "q": "'Él ___ a las siete.' (levantarse) boşluğa ne gelir?", "options": ["me levanta", "te levanta", "nos levanta", "se levanta"], "correct": 3, "explanation": "Él/ella/usted → se levanta. 3. tekil şahıs zamiri 'se' dir."}, {"section": "Verbos Pronominales", "sectionClass": "sec-pronom", "q": "Hangisi dönüşlü (pronominal) bir fiil DEĞİLDİR?", "options": ["ducharse", "acostarse", "desayunar", "vestirse"], "correct": 2, "explanation": "'Desayunar' (kahvaltı yapmak) dönüşlü değildir, zamir almaz. Diğerleri: ducharse, acostarse, vestirse dönüşlüdür."}, {"section": "Verbos Pronominales", "sectionClass": "sec-pronom", "q": "ACOSTARSE fiilinin 'yo' çekimi hangisidir?", "options": ["me acuesto", "me acosto", "se acuesto", "me acuesta"], "correct": 0, "explanation": "ACOSTARSE: yo → me acuesto. O>UE düzensizliği de var: acost→acuest."}, {"section": "Verbos Pronominales", "sectionClass": "sec-pronom", "q": "'Nosotros ___ ropa elegante.' (vestirse) boşluğa ne gelir?", "options": ["se vestimos", "os vestimos", "me vestimos", "nos vestimos"], "correct": 3, "explanation": "Nosotros → nos vestimos. 1. çoğul şahıs zamiri 'nos' tur."}, {"section": "Verbos Pronominales", "sectionClass": "sec-pronom", "q": "Dönüşlü fiillerde zamir hangi sırada kullanılır?", "options": ["Fiilden sonra gelir", "Fiilden önce gelir", "Cümle sonunda gelir", "Özne ile fiil arasında gelir"], "correct": 1, "explanation": "Çekimli fiillerde zamir fiilden ÖNCE gelir: me levanto, te duchas, se viste. Mastar halde ise sona yapışır: levantarse."}, {"section": "Días de la Semana", "sectionClass": "sec-dias", "q": "Belirli bir güne atıfta bulunurken hangi artikel kullanılır?", "options": ["los", "el", "la", "un"], "correct": 1, "explanation": "Belirli bir gün: 'el' → 'El viernes voy al cine.' Alışkanlık: 'los' → 'Los viernes salgo con amigos.'"}, {"section": "Días de la Semana", "sectionClass": "sec-dias", "q": "'¿Qué haces los domingos?' cümlesindeki 'los' ne ifade eder?", "options": ["Belirli bir pazar günü", "Her pazar (alışkanlık)", "Geçen pazar", "Gelecek pazar"], "correct": 1, "explanation": "'Los + gün' alışkanlığı ifade eder. 'Los domingos' = her pazar. Tek bir gün için 'el domingo' kullanılır."}, {"section": "Días de la Semana", "sectionClass": "sec-dias", "q": "'¿Sabes qué día es hoy? – Lunes.' cümlesinde neden artikel yok?", "options": ["Lunes eril olduğu için", "Soru cümlesi olduğu için", "Hangi gün olduğunu söylerken artikel kullanılmaz", "Cevap kısa olduğu için"], "correct": 2, "explanation": "Bugün hangi gün olduğunu söylerken artikel kullanılmaz: '¿Hoy? Lunes.' / '¿Mañana? Martes.'"}, {"section": "Días de la Semana", "sectionClass": "sec-dias", "q": "'El fin de semana' ne demektir?", "options": ["Hafta sonu", "Hafta içi", "Hafta başı", "Ay sonu"], "correct": 0, "explanation": "'El fin de semana' = hafta sonu (Cumartesi-Pazar). 'Fin' = son, 'semana' = hafta."}, {"section": "Situar en el Día", "sectionClass": "sec-situar", "q": "'Por la tarde' ne anlama gelir?", "options": ["Sabahleyin", "Öğle vakti", "Öğleden sonra", "Gece"], "correct": 2, "explanation": "Por la mañana = sabahleyin, al mediodía = öğle vakti, por la tarde = öğleden sonra, por la noche = gece."}, {"section": "Situar en el Día", "sectionClass": "sec-situar", "q": "'Al mediodía' ne anlama gelir?", "options": ["Gece yarısı", "Öğle vakti", "Sabah erken", "Akşam"], "correct": 1, "explanation": "'Al mediodía' = öğle vakti (12:00 civarı). 'Medio' = orta, 'día' = gün."}, {"section": "Situar en el Día", "sectionClass": "sec-situar", "q": "'Por la mañana voy a la universidad y, por la tarde, trabajo en un bar.' Ne anlıyoruz?", "options": ["Sabah barda çalışıyor", "Gün boyunca üniversitede", "Sabah üniversite, öğleden sonra bar", "Sadece akşam çalışıyor"], "correct": 2, "explanation": "'Por la mañana' = sabah → üniversite, 'por la tarde' = öğleden sonra → bar."}, {"section": "Situar en el Día", "sectionClass": "sec-situar", "q": "'Por la noche' günün hangi bölümüdür?", "options": ["Sabah", "Öğle", "Öğleden sonra", "Gece"], "correct": 3, "explanation": "'Por la noche' = gece. Günün dört bölümü: por la mañana, al mediodía, por la tarde, por la noche."}, {"section": "Expresar Frecuencia", "sectionClass": "sec-frec", "q": "En yüksek sıklıktan en düşüğe doğru sıralama hangisidir?", "options": ["siempre > a veces > nunca", "nunca > a veces > siempre", "a veces > siempre > nunca", "siempre > nunca > a veces"], "correct": 0, "explanation": "Sıklık sırası: siempre (her zaman) > casi siempre > normalmente > a menudo > a veces (bazen) > casi nunca > nunca (asla)."}, {"section": "Expresar Frecuencia", "sectionClass": "sec-frec", "q": "'Dos veces a la semana' ne anlama gelir?", "options": ["Ayda iki kez", "Haftada iki kez", "İki hafta", "Günde iki kez"], "correct": 1, "explanation": "'Dos veces a la semana' = haftada iki kez. 'A la semana' = haftada, 'al mes' = ayda."}, {"section": "Expresar Frecuencia", "sectionClass": "sec-frec", "q": "'A menudo' ne anlama gelir?", "options": ["Asla", "Bazen", "Sık sık", "Her zaman"], "correct": 2, "explanation": "'A menudo' = sık sık. Sıklık sıralamasında 'normalmente' ile 'a veces' arasında yer alır."}, {"section": "Expresar Frecuencia", "sectionClass": "sec-frec", "q": "'Casi nunca voy al gimnasio.' ne anlama gelir?", "options": ["Her zaman spor salonuna giderim", "Spor salonuna neredeyse hiç gitmem", "Bazen spor salonuna giderim", "Sık sık spor salonuna giderim"], "correct": 1, "explanation": "'Casi nunca' = neredeyse hiç. 'Neredeyse hiç spor salonuna gitmem.'"}, {"section": "Expresar Frecuencia", "sectionClass": "sec-frec", "q": "'Todas las mañanas' ne anlama gelir?", "options": ["Bazı sabahlar", "Her sabah", "Sabahları asla", "Geçen sabah"], "correct": 1, "explanation": "'Todas las mañanas' = her sabah. 'Todos/todas + los/las' = hepsi/her."}, {"section": "Actividades Diarias", "sectionClass": "sec-activ", "q": "'Hacer la cama' ne anlama gelir?", "options": ["Yatağı toplamak", "Yatak yapmak (üretmek)", "Uyumak", "Yatağı satın almak"], "correct": 0, "explanation": "'Hacer la cama' = yatağı toplamak/düzeltmek. Günlük aktivitelerden biridir."}, {"section": "Actividades Diarias", "sectionClass": "sec-activ", "q": "'Lavarse los dientes' ne anlama gelir?", "options": ["Yüz yıkamak", "El yıkamak", "Diş fırçalamak", "Duş almak"], "correct": 2, "explanation": "'Lavarse los dientes' = diş fırçalamak. 'Lavar' = yıkamak, 'dientes' = dişler."}, {"section": "Actividades Diarias", "sectionClass": "sec-activ", "q": "Günlük rutinde 'cenar' ne zaman yapılır?", "options": ["Sabah", "Öğle", "Akşam", "Gece yarısı"], "correct": 2, "explanation": "'Cenar' = akşam yemeği yemek. Desayunar = kahvaltı, almorzar/comer = öğle yemeği, cenar = akşam yemeği."}, {"section": "Actividades Diarias", "sectionClass": "sec-activ", "q": "'Hacer deporte' ne anlama gelir?", "options": ["Maç izlemek", "Spor yapmak", "Spor haberleri okumak", "Spor kıyafeti giymek"], "correct": 1, "explanation": "'Hacer deporte' = spor yapmak. Günlük aktiviteler arasındadır."}, {"section": "Actividades Diarias", "sectionClass": "sec-activ", "q": "Hangisi doğru günlük sıralamadır?", "options": ["acostarse → desayunar → levantarse", "levantarse → ducharse → desayunar", "cenar → almorzar → desayunar", "vestirse → ducharse → levantarse"], "correct": 1, "explanation": "Doğru sıra: levantarse (kalkmak) → ducharse (duş almak) → desayunar (kahvaltı). Mantıksal günlük rutin sırası."}, {"section": "Yorumlar (Lidia, Elena...)", "sectionClass": "sec-yorum", "q": "Lidia hangi günler ve ne zaman mutlu?", "options": ["Hafta sonları sabah", "Pazartesi ve çarşamba akşam yemeği saatinde", "Her gün öğlen", "Cuma geceleri"], "correct": 1, "explanation": "Lidia: 'Los lunes y los miércoles a la hora de cenar, porque estoy con mis hijas.' = Pazartesi ve çarşamba akşam yemeğinde, çünkü kızlarıyla birlikte."}, {"section": "Yorumlar (Lidia, Elena...)", "sectionClass": "sec-yorum", "q": "Elena ne zaman köpeğiyle gezintiye çıkıyor?", "options": ["Cumartesi akşamları", "Her gün öğlen", "Hafta içi geceleri", "Pazar sabahları"], "correct": 3, "explanation": "Elena: 'Los domingos por la mañana, cuando paseo con mi perro.' = Pazar sabahları köpeğimle gezdiğimde."}, {"section": "Yorumlar (Lidia, Elena...)", "sectionClass": "sec-yorum", "q": "Blanca her sabah ne yapıyor?", "options": ["Koşuya çıkıyor", "Kahvaltı hazırlıyor", "Kitap okuyor", "Yarım saat yoga yapıyor"], "correct": 3, "explanation": "Blanca: 'Todas las mañanas cuando me levanto; hago media hora de yoga y me encanta.' = Her sabah kalktığımda yarım saat yoga yapıyorum."}, {"section": "Yorumlar (Lidia, Elena...)", "sectionClass": "sec-yorum", "q": "Sergio perşembe geceleri ne yapıyor?", "options": ["Müzik grubuyla çalıyor", "Sinemaya gidiyor", "Spor yapıyor", "Ders çalışıyor"], "correct": 0, "explanation": "Sergio: 'Los jueves por la noche, porque toco con mi grupo de música.' = Perşembe geceleri müzik grubumla çalıyorum."}, {"section": "Yorumlar (Lidia, Elena...)", "sectionClass": "sec-yorum", "q": "Adela hafta sonları ne yapıyor?", "options": ["Arkadaşlarıyla dağa gidiyor", "Evde dinleniyor", "Sinemaya gidiyor", "Alışveriş yapıyor"], "correct": 0, "explanation": "Adela: 'Los fines de semana, porque voy a la montaña con mis amigos.' = Hafta sonları arkadaşlarımla dağa gidiyorum."}, {"section": "Gloria Metni", "sectionClass": "sec-gloria", "q": "Gloria'nın tortilla günü hangi mevsimde kutlanır?", "options": ["Kışın", "Yazın", "Sonbaharda", "İlkbaharda"], "correct": 3, "explanation": "'Cada año en primavera' = her yıl ilkbaharda. Primavera = ilkbahar."}, {"section": "Gloria Metni", "sectionClass": "sec-gloria", "q": "Gloria tortilla gününde ne yapar?", "options": ["Erken uyanır, rahat giyinir, ailesine gider", "Geç kalkar ve sinemaya gider", "Okula gider ve ders çalışır", "Arkadaşlarıyla bara gider"], "correct": 0, "explanation": "'Me despierto temprano, me visto con ropa cómoda y voy a casa de mis padres.' = Erken uyanırım, rahat giyinirim ve ailemin evine giderim."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mafalda nasıl bir çocuktur?", "options": ["Tembel ve ilgisiz", "Utangaç ve sessiz", "Kaba ve dikkatsiz", "Zeki ve çok meraklı"], "correct": 3, "explanation": "'Mafalda es una niña inteligente y muy curiosa.' = Mafalda zeki ve çok meraklı bir kızdır."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mafalda sık sık ne okur?", "options": ["Roman", "Dergi", "Çizgi roman", "Gazete"], "correct": 3, "explanation": "'A menudo lee el periódico.' = Sık sık gazete okur. 'El periódico' = gazete."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mafalda neyi sevmez?", "options": ["Okulu", "Hayvanları", "Müziği", "Adaletsizlikleri"], "correct": 3, "explanation": "'A Mafalda no le gustan las injusticias.' = Mafalda adaletsizlikleri sevmez."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mafalda ne hayal eder?", "options": ["Daha iyi bir dünyayı", "Zengin olmayı", "Ünlü olmayı", "Büyük bir ev almayı"], "correct": 0, "explanation": "'Sueña con un mundo mejor.' = Daha iyi bir dünya hayal eder."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Manolito büyüyünce ne yapmak istiyor?", "options": ["Doktor olmak", "Öğretmen olmak", "Futbolcu olmak", "Bir süpermarket zinciri açmak"], "correct": 3, "explanation": "'De mayor, quiere abrir una cadena de supermercados.' = Büyüyünce bir süpermarket zinciri açmak istiyor."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Manolito nerede çalışıyor?", "options": ["Okulda", "Restoranda", "Süpermarkette", "Babasının dükkanında"], "correct": 3, "explanation": "'Trabaja en la tienda de su padre.' = Babasının dükkanında çalışıyor."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Susanita hakkında hangisi doğrudur?", "options": ["Başkalarının hayatını konuşmayı sever", "Mafalda ile aynı düşünür", "Çok utangaçtır", "Okulu çok sever"], "correct": 0, "explanation": "'A Susanita le encanta hablar de la vida de los demás y criticarlos.' = Başkalarının hayatını konuşmayı ve onları eleştirmeyi çok sever."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Susanita büyüyünce ne istiyor?", "options": ["Avukat olmak", "Dünyayı gezmek", "Ünlü bir yazar olmak", "Zengin ve yakışıklı biriyle evlenip çok çocuk sahibi olmak"], "correct": 3, "explanation": "'De mayor, quiere casarse con un hombre rico y guapo, y tener muchos hijos.' = Zengin ve yakışıklı bir adamla evlenip çok çocuk sahibi olmak istiyor."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Felipe neden ödevlerini yapmaz?", "options": ["Uyumayı veya oynamayı tercih ettiği için", "Çok meşgul olduğu için", "Hasta olduğu için", "Öğretmenini sevmediği için"], "correct": 0, "explanation": "'No hace nunca los deberes porque prefiere dormir o jugar.' = Uyumayı veya oynamayı tercih ettiği için ödevlerini asla yapmaz."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Felipe sabahları ne hayal eder?", "options": ["Okulun artık var olmadığını", "Tatile gitmeyi", "Süper kahraman olmayı", "Uçmayı"], "correct": 0, "explanation": "'Por la mañana, sueña que la escuela ya no existe.' = Sabahları okulun artık var olmadığını hayal eder."}];
+var answered={};var timerInterval;var timeLeft=60*60;
+function renderQuestions(){
+var c=document.getElementById("questionsContainer");var L=["A","B","C","D"];
+for(var i=0;i<questions.length;i++){
+if(i===READING_START){
+var dv=document.createElement("div");dv.className="divider";
+dv.innerHTML='<div class="divider-text divider-mafalda">📖 Okuduğunu Anlama – Mafalda</div>';
+c.appendChild(dv);
+var rb=document.createElement("div");rb.className="reading-box";
+rb.innerHTML='<div class="rtitle">🎭 Mafalda y sus amigos</div><div><span class="char-name mafalda">MAFALDA</span><p>Mafalda es una niña inteligente y muy curiosa, que les hace muchas preguntas a sus padres. Le gusta mucho ir a la escuela y le entusiasma aprender cosas. A menudo lee el periódico y es muy crítica con la situación política del mundo. A Mafalda no le gustan las injusticias y sueña con un mundo mejor.</p></div><div><span class="char-name manolito">MANOLITO</span><p>Manolito es un niño un poco bruto y en la escuela no es buen estudiante. Pero es que a él no le interesa la escuela. Manolito quiere ganar dinero y ser un hombre importante. Todas las tardes y los fines de semana, trabaja en la tienda de su padre. De mayor, quiere abrir una cadena de supermercados.</p></div><div><span class="char-name susanita">SUSANITA</span><p>Es muy amiga de Mafalda, pero las dos son muy diferentes. A Susanita le encanta hablar de la vida de los demás y criticarlos. Cree que es el centro del universo. De mayor, quiere casarse con un hombre rico y guapo, y tener muchos hijos.</p></div><div><span class="char-name felipe">FELIPE</span><p>Felipe es muy tímido, le gusta mucho una niña de su escuela, pero no se atreve a hablar con ella. No hace nunca los deberes porque prefiere dormir o jugar. No le gusta nada ir a clase y, por la mañana, sueña que la escuela ya no existe.</p></div>';
+c.appendChild(rb);
+}
+var q=questions[i];var card=document.createElement("div");card.className="question-card";card.id="card-"+i;var oh="";
+for(var j=0;j<q.options.length;j++){oh+='<button class="option-btn" id="opt-'+i+"-"+j+'" onclick="selectOption('+i+","+j+')"><span class="letter">'+L[j]+"</span><span>"+q.options[j]+"</span></button>";}
+card.innerHTML='<span class="section-label '+q.sectionClass+'">'+q.section+'</span><div class="question-number">Soru '+(i+1)+" / "+TOTAL+'</div><div class="question-text">'+q.q+'</div><div class="options-grid">'+oh+'</div><div class="explanation" id="exp-'+i+'"></div>';
+c.appendChild(card);
+}}
+function selectOption(qi,oi){
+if(answered[qi]!==undefined)return;answered[qi]=oi;var q=questions[qi];var ok=oi===q.correct;
+var card=document.getElementById("card-"+qi);var exp=document.getElementById("exp-"+qi);
+for(var j=0;j<q.options.length;j++){var btn=document.getElementById("opt-"+qi+"-"+j);btn.classList.add("disabled");if(j===q.correct)btn.classList.add("correct");if(j===oi&&!ok)btn.classList.add("wrong");}
+if(ok){card.classList.add("correct-card");exp.className="explanation correct-exp show";exp.innerHTML="✅ Doğru! "+q.explanation;}
+else{card.classList.add("wrong-card");exp.className="explanation wrong-exp show";exp.innerHTML="❌ Yanlış! "+q.explanation;}
+updateProgress();
+}
+function updateProgress(){var cnt=Object.keys(answered).length;document.getElementById("progressText").textContent=cnt+" / "+TOTAL;document.getElementById("progressBar").style.width=(cnt/TOTAL*100)+"%";}
+function startTimer(){timerInterval=setInterval(function(){timeLeft--;if(timeLeft<=0){clearInterval(timerInterval);submitTest();return;}var m=Math.floor(timeLeft/60),s=timeLeft%60;var el=document.getElementById("timer");el.textContent="⏱ "+(m<10?"0":"")+m+":"+(s<10?"0":"")+s;if(timeLeft<=120)el.className="timer danger";else if(timeLeft<=300)el.className="timer warning";},1000);}
+function submitTest(){
+clearInterval(timerInterval);document.getElementById("submitBtn").disabled=true;
+for(var i=0;i<questions.length;i++){if(answered[i]===undefined){answered[i]=-1;var card=document.getElementById("card-"+i);card.classList.add("wrong-card");for(var j=0;j<questions[i].options.length;j++){var btn=document.getElementById("opt-"+i+"-"+j);btn.classList.add("disabled");if(j===questions[i].correct)btn.classList.add("correct");}var exp=document.getElementById("exp-"+i);exp.className="explanation wrong-exp show";exp.innerHTML="⚠️ Cevaplanmadı! "+questions[i].explanation;}}
+var ct=0;var ss={};
+for(var i=0;i<questions.length;i++){var ok=answered[i]===questions[i].correct;if(ok)ct++;var sn=questions[i].section;if(!ss[sn])ss[sn]={correct:0,total:0};ss[sn].total++;if(ok)ss[sn].correct++;}
+var wt=TOTAL-ct;var pct=Math.round(ct/TOTAL*100);
+document.getElementById("correctCount").textContent=ct;document.getElementById("wrongCount").textContent=wt;
+var circle=document.getElementById("scoreCircle");circle.textContent="%"+pct;
+var sc=pct>=70?"#22c55e":pct>=50?"#f59e0b":"#ef4444";
+circle.style.setProperty("--score-color",sc);circle.style.setProperty("--score-deg",(pct/100*360)+"deg");
+var sh="";for(var name in ss){var d=ss[name];var sp=Math.round(d.correct/d.total*100);sh+='<div class="section-score-item"><div class="ss-title">'+name+'</div><div class="ss-value">%'+sp+'</div><div class="ss-detail">'+d.correct+"/"+d.total+" doğru</div></div>";}
+document.getElementById("sectionScores").innerHTML=sh;
+var panel=document.getElementById("resultsPanel");panel.classList.add("show");panel.scrollIntoView({behavior:"smooth"});
+}
+renderQuestions();startTimer();
+</script>
+</body>
+</html>
